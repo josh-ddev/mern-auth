@@ -4,10 +4,12 @@ import AboutPage from "./pages/about"
 import SigninPage from "./pages/signin"
 import SignupPage from "./pages/signup"
 import ProfilePage from "./pages/profile"
+import Header from "./components/Header"
 
 function App() {
   return (
     <BrowserRouter>
+    <Header/>
     <Routes>
       <Route path="/" element={<HomePage/>}/>
       <Route path="/about" element={<AboutPage/>}/>
